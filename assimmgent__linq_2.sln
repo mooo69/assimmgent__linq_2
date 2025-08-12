@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "assimmgent__linq_2", "assimmgent__linq_2\assimmgent__linq_2.csproj", "{DBED512B-9ABD-41BB-A3E4-A2B13C4F3379}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DBED512B-9ABD-41BB-A3E4-A2B13C4F3379}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBED512B-9ABD-41BB-A3E4-A2B13C4F3379}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBED512B-9ABD-41BB-A3E4-A2B13C4F3379}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBED512B-9ABD-41BB-A3E4-A2B13C4F3379}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {01D06B80-1B98-4570-B732-4D3D5EC04F88}
+	EndGlobalSection
+EndGlobal
